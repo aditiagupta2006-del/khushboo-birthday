@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <title>Happy Birthday Khushboo ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sparkles" aria-hidden="true"></div>
+  <header class="topbar"><span class="brand">A LITTLE SURPRISE ✦</span><span class="date">30 · 12 · 2026</span></header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="eyebrow">A DAY AS SPECIAL AS YOU</div>
+      <div class="gold-line"></div>
+      <p class="small-intro">To my beautiful sister</p>
+      <h1>Happy Birthday,<br><em>Khushboo</em><span class="gold-dot">.</span></h1>
+      <p class="hero-copy">Today is all about celebrating you — your smile, your kindness, and all the little things that make you one of a kind.</p>
+      <button class="gold-button" id="openSurprise">Open your surprise <span>✦</span></button>
+      <div class="scroll-note">SCROLL TO UNWRAP THE MEMORIES ↓</div>
+      <div class="hero-glow"></div>
+    </section>
+
+    <section class="message-section reveal" id="message">
+      <div class="section-kicker">A NOTE FROM ME</div>
+      <h2>For my forever<br><em>person.</em></h2>
+      <div class="message-card">
+        <div class="quote-mark">“</div>
+        <p>Dear Khushboo,</p>
+        <p>Life is brighter with you in it. Thank you for being a part of my every kind of day — the happy ones, the silly ones, and even the difficult ones. I hope this new year of your life brings you endless reasons to smile, courage to follow every dream, and all the love your heart can hold.</p>
+        <p class="signature">With lots of love, always ♡</p>
+      </div>
+      <div class="tiny-stars">✧ &nbsp; ✦ &nbsp; ✧</div>
+    </section>
+
+    <section class="gallery-section reveal" id="memories">
+      <div class="section-kicker">LITTLE MOMENTS, BIG LOVE</div>
+      <h2>Our memory <em>lane.</em></h2>
+      <p class="section-copy">Every picture holds a little story. Here's to all the memories we've made and all the beautiful ones still waiting for us.</p>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <section class="wish-section reveal">
+      <div class="wish-frame">
+        <div class="section-kicker">MAKE A WISH</div>
+        <div class="cake" aria-label="Birthday cake">🕯️<br>🎂</div>
+        <h2>Make this year<br><em>magical.</em></h2>
+        <p>May every candle you blow out become a beautiful new beginning.</p>
+        <button class="outline-button" id="wishButton">Send a birthday wish ✨</button>
+        <p class="wish-result" id="wishResult" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-star">✦</div>
+    <h2>Keep shining,<br><em>Khushboo.</em></h2>
+    <p>Made with love, just for you.</p>
+    <span class="footer-date">HAPPY BIRTHDAY · 30 DECEMBER 2026</span>
+  </footer>
+
+  <div class="modal" id="surpriseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button class="close-modal" id="closeModal" aria-label="Close">×</button>
+      <div class="modal-star">✦</div>
+      <div class="section-kicker">YOUR LITTLE SURPRISE</div>
+      <h2 id="modalTitle">You are<br><em>so loved.</em></h2>
+      <p>Khushboo, no matter how much time passes, you'll always be someone incredibly special. Never stop smiling, dreaming, and being your wonderful self. Happy Birthday! ❤️</p>
+      <button class="gold-button" id="modalDone">Awww, thank you ♡</button>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-modal="true" role="dialog">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close photo">×</button>
+    <img id="lightboxImage" src="" alt="Memory enlarged">
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
