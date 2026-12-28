@@ -1,5 +1,15 @@
 const photos = [
-  "photos/memory-01.webp",\n  "photos/memory-02.webp",\n  "photos/memory-03.webp",\n  "photos/memory-04.jpg",\n  "photos/memory-05.webp",\n  "photos/memory-06.webp",\n  "photos/memory-07.webp",\n  "photos/memory-08.webp",\n  "photos/memory-09.webp",\n  "photos/memory-10.webp",\n  "photos/memory-11.webp"
+  "photos/memory-01.webp",
+  "photos/memory-02.webp",
+  "photos/memory-03.webp",
+  "photos/memory-04.jpg",
+  "photos/memory-05.webp",
+  "photos/memory-06.webp",
+  "photos/memory-07.webp",
+  "photos/memory-08.webp",
+  "photos/memory-09.webp",
+  "photos/memory-10.webp",
+  "photos/memory-11.webp"
 ];
 const gallery = document.getElementById('gallery');
 photos.forEach((src, index) => {
